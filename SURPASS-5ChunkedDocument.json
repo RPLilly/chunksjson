@@ -1,0 +1,232 @@
+[
+{
+  "text": "\nIMPORTANCE\nThe effects of tirzepatide, a dual glucose-dependent insulinotropic polypeptide and glucagon-like peptide-1 receptor agonist, as an addition to insulin glargine for treatment of type 2 diabetes have not been described.\n\n\nOBJECTIVE\nTo assess the efficacy and safety of tirzepatide added to insulin glargine in patients with type 2 diabetes with inadequate glycemic control.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "IMPORTANCE,OBJECTIVE",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nDESIGN, SETTING, AND PARTICIPANTS\nRandomized phase 3 clinical trial conducted at 45 medical research centers and hospitals in 8 countries (enrollment from August 30, 2019, to March 20, 2020; follow-up completed January 13, 2021) in 475 adults with type 2 diabetes and inadequate glycemic control while treated with once-daily insulin glargine with or without metformin.\n\n\nINTERVENTIONS\nPatients were randomized in a 1:1:1:1 ratio to receive once-weekly subcutaneous injections of 5-mg (n = 116), 10-mg (n = 119), or 15-mg (n = 120) tirzepatide or volume-matched placebo (n = 120) over 40 weeks. Tirzepatide was initiated at 2.5 mg/week and escalated by 2.5 mg every 4 weeks until the assigned dose was achieved.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "DESIGN, SETTING, AND PARTICIPANTS; INTERVENTIONS,INTERVENTIONS",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nMAIN OUTCOMES AND MEASURES\nThe primary endpoint was mean change from baseline in glycated hemoglobin A1c (HbA1c) at week 40. The 5 key secondary end points included mean change in body weight and percentage of patients achieving prespecified HbA1c levels.\n\n\nCONCLUSIONS AND RELEVANCE\nAmong patients with type 2 diabetes and inadequate glycemic control despite treatment with insulin glargine, the addition of subcutaneous tirzepatide, compared with placebo, to titrated insulin glargine resulted in statistically significant improvements in glycemic control after 40 weeks.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "MAIN OUTCOMES AND MEASURES; CONCLUSIONS AND RELEVANCE,CONCLUSIONS AND RELEVANCE",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nBackground\nBasal insulins are widely used inpatients with type 2 diabetes and inadequate glycemic control with oral glucose-lowering medications. Although increasing the basal insulin dose often improves glycemic control, it can also be associated with increased risk of hypoglycemia and weight gain, resulting in inadequate intensification of insulin dose in clinical practice. 1\n\nWhen added to basal insulin, selective glucagon-like peptide-1 (GLP-1) receptor agonists have demonstrated improved glycemic control and body weight loss without increasing the risk of hypoglycemia and reducing insulin requirements. 2-6 Glucose-dependent insulinotropic polypeptide is the primary incretin hormone responsible for meal-stimulated insulin secretion in healthy individuals.7 It also suppresses glucagon secretion during hyperglycemia, signals glucagon secretion during hypoglycemia, facilitates postprandial lipid clearance, and promotes satiety.8-10 Tirzepatide is a novel, once-weekly dual glucose-dependent insulinotropic polypeptide and GLP-1 receptor agonist that is administered via subcutaneous injection and has shown statistically significant reductions in hemoglobin A1c (HbA1c) and body weight compared with the GLP-1 receptor agonist semaglutide(1mg), 11 insulin degludec,12 and insulin glargine 13 when added to oral glucose-lowering medications. Additionally ,tirzepatide was associated with reductions in blood pressure and improvements in lipid profile. 11-14\n\nThe safety profile of tirzepatide was found to be similar to that of the GLP-1 receptor agonist class. 11-14\n\nThe SURPASS-5 study evaluated the efficacy and safety of 3 doses of tirzepatide (5 mg, 10 mg, and 15 mg) compared with placebo as an addition to titrated basal insulin in patients with type 2 diabetes inadequately controlled with basal insulin, with or without metformin.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Background",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nQuestion\nWhat is the effect of once-weekly subcutaneous tirzepatide compared with placebo when added to titrated insulin glargine on glycemic control in patients with type 2 diabetes?\n\n\nMeaning\nAmong patients with type 2 diabetes and inadequate glycemic control despite treatment with insulin glargine, the addition of subcutaneous tirzepatide, compared with placebo, to titrated insulin glargine resulted in statistically significant improvements in glycemic control after 40 weeks.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Question,Meaning",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nMethods\nThis study was a 40-week, phase 3, randomized, double-blind, parallel, multicenter, placebo-controlled study conducted at 45 medical research centers and hospitals in the US, Japan, Czech Republic, Germany, Poland, Puerto Rico, Slovakia, and Spain. The start date of enrollment was August 30, 2019, the last patient was randomized on March 20, 2020, and the date of final follow-up was January 13, 2021. The trial protocol (Supplement1) was approved by the ethical review board at each site and followed according to the principles laid out in the Declaration of Helsinki, Council for International Organizations of Medical Sciences International Ethical Guidelines, the International Council of Harmonization guidelines, and local laws and regulations. All patients provided written informed consent before participation in the study.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Methods",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nParticipants\nEligible patients were adults with type 2 diabetes, baseline HbA1c of 7.0% to 10.5% (53-91 mmol/mol) inclusive, and body mass index (BMI) of at least 23 receiving stable doses of once-daily insulin glargine (\\>20 IU/d or \\>0.25 IU/kg/d) with or without metformin (≥1500 mg/d). Patients needed further insulin glargine dose increase at the randomization visit per\n\nthe treat-to-target algorithm (median value of the last 3 self-monitored blood glucose values for fasting blood glucose \\>100 mg/dL; see details in eTable 1 in Supplement 2). Key exclusion criteria included the presence of type 1 diabetes, history of pancreatitis, nonproliferative diabetic retinopathy requiring acute treatment, proliferative diabetic retinopathy, diabetic maculopathy, hepatitis, hypoglycemia unawareness, gastroparesis, estimated glomerular filtration rate (eGFR) less than 30 mL/min/1.73 m2 (or \\<45 mL/min/1.73 m2 for patients receiving metformin), and use of any other antihyperglycemia medication in the 3 months before screening (for complete list of eligibility criteria see eAppendix in Supplement 2). The study was not designed to represent the racial diversity of each of the participating countries.To meet regulatory requirements, race and ethnicity were recorded in this study and were determined by the participant according to fixed selection categories.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Participants",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nRandomization and Blinding\nPatients were randomized in a 1:1:1:1 ratio to receive 5 mg, 10 mg, or 15 mg of tirzepatide or volume-matched placebo (Figure 1) with a blocking schema (block size of 4) by a computer-generated random sequence using an interactive web response system and stratified based on country, baseline HbA1c (≤8.0%or\\>8.0% \\[ ≤ 64 mmol/mol or \\> 64 mmol/mol \\]), and baseline metformin use. Investigators, site staff, clinical monitors, external independent adjudication committee members, sponsors, and patients remained blinded to the treatment assignments until study completion. All cases of suspected pancreatitis and major adverse cardiovascular events were adjudicated by an independent clinical endpoint committee in a blinded manner (eAppendix in Supplement 2).\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Randomization and Blinding",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nInterventions\nPatients were randomized to receive once-weekly subcutaneous injections of the allocated tirzepatide (Eli Lilly and Company) or placebo treatment for 40 weeks, followed by a 4-week safety follow-up period (eFigure 1 in Supplement 2).\n\nThe treatment period consisted of an initial 4-week insulin stabilization period followed by a 36-week insulin titration period. Patients administered their assigned treatment dose using single-dose pens.\n\nAll patients were instructed to continue receiving insulin glargine (100 U/mL) once daily for the entire treatment period and measure their fasting blood glucose daily. To minimize risk of hypoglycemia, patients were required to keep the dose of insulin glargine unchanged until week 4, except for safety reasons. Additionally, patients with HbA1c less than or equal to 8.0% at randomization were required to reduce the dose of insulin glargine by 20% to reduce potential risk of hypoglycemia. Between weeks 5 and 40, patients in all treatment groups were instructed to self-adjust the dose of insulin glargine using their self-measured blood glucose values to a target fasting blood glucose of less than100 mg/dL as per the treat-to-target algorithm (eTable 1 in Supplement 2).\n\nTirzepatide doses were escalated gradually to improve gastrointestinal tolerability. All patients started tirzepatide at a 2.5-mg dose, which was increased by 2.5 mg every 4 weeks until they reached their randomly assigned dose. For the comparator group, patients received matching doses of placebo using an injection device of identical appearance.\n\nPatients using metformin at baseline were required to continue the same dose and formulation for the entire study duration. Patients were permitted to use concomitant medications as required, except for other antihyperglycemic and weight loss medications to avoid interference with the assessment of efficacy and safety. Rescue therapy with other glucose-lowering agents was allowed per protocol criteria; however, other basal insulins, GLP-1 receptor agonists, dipeptidyl peptidase-4 inhibitors, and pramlintide were not permitted (Supplement1).\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Interventions",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nOutcomes\nThe primary efficacy endpoint was mean change from baseline in HbA1c at week 40. The primary objective was to compare 10-mg tirzepatide and 15-mg tirzepatide dose groups\n\nwith placebo. Key secondary objectives, controlled for type I error rate (in a graphical testing scheme described in eAppendix in Supplement 2), included the comparison of 5-mg tirzepatide vs placebo for mean change from baseline in HbA1c; comparisons of 5-mg, 10-mg, and 15-mg tirzepatide vs placebo for mean change from baseline in body weight, fasting serum glucose, percentage of patients with HbA1c less than 7.0% (\\<53 mmol/mol), and comparison of 10-mg and 15-mg tirzepatide vs placebo for the percentage of patients with HbA1c less than 5.7% (\\<39 mmol/mol), all at week 40. Other secondary and exploratory efficacy objectives not controlled for type I error rate compared 5-mg tirzepatide vs placebo for the percentage of patients with HbA1c less than 5.7% and compared 5-mg, 10-mg, and 15-mg tirzepatide vs placebo for the percentage of patients with HbA1c less than or equal to 6.5% (≤48 mmol/mol) and body weight loss of greater than or equal to 5%, 10%, and 15%; mean change in daily average 7-point self-monitored blood glucose; daily mean change in insulin glargine dose; and mean change in fasting lipids, waist circumference, and BMI. Composite end points of the percentage of patients with HbA1c less than 7.0% or less than or equal to 6.5% without weight gain and clinically significant documented symptomatic hypoglycemia (blood glucose \\<54 mg/dL) or severe hypoglycemia at week 40 were also assessed.\n\nSafety assessments included treatment-emergent adverse events, early discontinuation of study treatment due to adverse events, adjudicated pancreatitis, serum calcitonin, incidence of injection site reaction and hypersensitivity reactions, mean change from baseline in systolic and diastolic blood pressure and pulse rate, occurrence of hypoglycemic events (including severe hypoglycemic events defined as episodes with severe cognitive impairment requiring the assistance of another person to actively administer carbohydrate, glucagon, or other resuscitative actions), and incidence of initiation of rescue therapy for persistent hyperglycemia.\n\nThe adjudicated major adverse cardiovascular event results were planned to contribute toward a meta-analysis across all SURPASS trials for the establishment of cardiovascular safety of tirzepatide.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Outcomes",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nSample Size Calculation\nA sample size of 472 patients (assuming a dropout rate of up to 28%) was calculated to provide a power of at least 90% to demonstrate statistical superiority of 10-mg and/or 15-mg tirzepatide vs placebo for change from baseline in HbA1c at week 40. The calculation included an assumed difference between treatment groups of 0.6% (6.6 mmol/mol) in HbA1c based on data from the phase 2 trial 15 and from a study with a GLP-1 receptor agonists featuring a similar design. 2\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Sample Size Calculation",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nStatistical Analyses — Analysis Populations and Significance\nEfficacy and safety analyses were performed on the population composed of all randomly assigned patients exposed to at least 1 dose of the study drug. Additionally, for efficacy endpoints, patients who discontinued the study drug after randomization for not fulfilling any of the eligibility criteria were excluded. The full analysis set comprised data from all randomly assigned patients exposed to at least 1 dose of the study drug during the treatment period, regardless of treatment adherence or use of rescue therapy. The efficacy analysis set comprised data from all randomly assigned patients exposed to at least 1 dose of the study drug receiving treatment without use of rescue therapy. The safety analyses were performed on all randomly assigned patients exposed to at least 1 dose of the study drug with all data from the start of study treatment to the end of safety follow-up (safety analysis set). The primary objective tested the 10-mg and 15-mg tirzepatide doses in parallel, controlled for multiplicity, and were accompanied by 2-sided 97.5% CIs; statistical significance was defined as P < .025. All other treatment difference results from statistical analyses were accompanied with 2-sided 95% CIs and P values; statistical significance was defined as P < .05.\n\nPrimary and key secondary endpoints were evaluated for 2 estimands (treatment regimen estimand and efficacy estimand). Type I error rate was controlled within each estimand for evaluation of primary and key secondary objectives using a graphical approach (eAppendix in Supplement 2). Because of the potential for type I error due to multiple comparisons, findings for analyses of other secondary and lower endpoints should be interpreted as exploratory. For other secondary and exploratory endpoints, the efficacy estimand was evaluated unless specified otherwise. All statistical analyses were performed using SAS, version 9.4 (SAS Institute).\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Statistical Analyses — Analysis Populations and Significance",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nStatistical Analyses — Estimand Modeling Approaches\nThe treatment regimen estimand evaluated the treatment effect of tirzepatide treatments relative to placebo, irrespective of adherence to investigational product or introduction of rescue therapy. Statistical models used the full analysis set for analysis relative to the treatment regimen estimand. For continuous endpoints, an analysis of covariance model with treatment, country, baseline metformin use (yes or no), and baseline HbA1c (≤8.0% or >8.0%; excluding HbA1c endpoint) as fixed effects and baseline endpoint value as a covariate was used. For categorical end points, logistic regression with the same fixed effects and covariate as continuous endpoints was used. Missing values at week 40 were imputed 100 times using the method of multiple imputation based on the placebo group. Statistical inference over imputed data was guided by the Rubin rule. A post hoc mixed-effects regression analysis of the primary end point with site as a random effect was performed to account for multiple sites.\n\nThe efficacy estimand evaluated the treatment effect of tirzepatide treatments relative to placebo if all patients adhered to treatment and had not received rescue therapy.\n\nStatistical models used the efficacy analysis set for analysis relative to the efficacy estimand. Continuous endpoints used a mixed model for repeated measures on the efficacy analysis set with treatment, visit, treatment × visit interaction, country, baseline metformin use (yes or no), and baseline HbA1c category (≤8.0% or >8.0%; excluding HbA1c end point) as fixed effects and baseline end point value as a covariate.\n\nFor categorical end points, we used logistic regression with the same factor and covariate (excluding visit effects) as continuous endpoints, where missing endpoints were dichotomized after they were predicted from the continuous endpoint mixed model for repeated measures analysis explained above. A subgroup analysis was conducted for the primary endpoint based on baseline HbA1c category (≤8.0% or >8.0%) to test for any treatment × subgroup interaction at week 40, because patients with baseline HbA1c less than or equal to 8.0% reduced the dose of insulin glargine by 20% after randomization.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Statistical Analyses — Estimand Modeling Approaches",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nPatient Disposition and Baseline Characteristics\nOf the 586 patients assessed for eligibility, 475 were randomized and received at least 1 dose of study drug (Figure1). A total of 451 (94.9%) patients completed the study and 424 (89.3%) completed the study treatment. Key reasons for premature study treatment discontinuation across treatment groups in decreasing order of frequency were adverse events, withdrawal by patients, and protocol deviation.\n\nAt baseline, the demographics and clinical characteristics of patients were balanced across the 4 treatment groups (Table 1). Overall, at baseline, patients had a mean age of 61 years, mean BMI of 33.4, mean duration of diabetes of 13.3 years, mean HbA1c of 8.31% (67 mmol/mol), and median insulin glargine dose of 30.0 IU/d, and 394 (82.9%) were using metformin.\n\n\nPrimary Outcome\nFor the efficacy estimand, corresponding changes were −2.59% with both 10-mg and 15-mg tirzepatide vs −0.93% with placebo (10mg: difference, −1.66% \\[97.5% CI, −1.91% to −1.40%\\]; P \\< .001; 15 mg: difference, −1.65%\\[97.5%CI,−1.91%to−1.40%\\];Figure2B;eTables2and 3 and eFigure 2A in Supplement 2).\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Patient Disposition and Baseline Characteristics,Primary Outcome",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nKey Secondary Outcomes\nFor the efficacy estimand, the corresponding change was −2.23% (difference vs placebo, −1.30% \\[95% CI, −1.52% to −1.07%\\]; P \\< .001; Figure 2B; eTable 2 and eFigure 2A in Supplement 2).\n\nConsistent results were observed for the percentage of patients reaching HbA1c targets of less than 7% and less than 5.7% for 10-mg and 15-mg tirzepatide groups vs the placebo group using the efficacy estimand (eTable2 and eFigure 2B in Supplement 2). The results were consistent when fasting serum glucose was assessed using the efficacy estimand (Figure 2D; eTable 2 in Supplement 2). For the efficacy estimand, the corresponding change in mean body weight with 5-mg tirzepatide was −6.2 kg, 10-mg tirzepatide was −8.2 kg, and 15-mg tirzepatide was −10.9 kg vs 1.7 kg with placebo (5 mg: difference, −7.8 kg \\[95% CI, −9.4 to −6.3\\]; 10 mg: difference, −9.9 \\[95% CI, −11.5 to −8.3\\]; 15 mg: difference, −12.6 \\[95% CI, −14.2 to −11.0\\];P \\< .001 for all; Figure 2E; eTable2 in Supplement 2).\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Key Secondary Outcomes",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nAdditional Secondary and Exploratory Endpoints\nHbA1c less than 7.0% (78%-80% vs 12%) or less than or equal to 6.5% (67%-78% vs 8%) without body weight gain and without clinically significant documented hypoglycemia or severe hypoglycemia (P < .001 for all; efficacy estimand; eTable 2 in Supplement 2). At week 40, the mean daily, premeal, and postmeal self-monitored blood glucose readings in all the 3 tirzepatide groups reduced significantly from baseline vs the placebo group, with values of less than 140 mg/dL (eTable 2 and eFigure 2D in Supplement 2). A subgroup analysis based on baseline HbA1c of less than or equal to 8% or greater than 8% revealed no significant treatment × subgroup interaction between subgroups for mean HbA1c change from baseline (eTable 4 in Supplement 2).\n\nThe data for insulin glargine dose, lipids, pulse rate, blood pressure, BMI, and waist circumference presented below correspond to the efficacy estimand. Mean daily insulin glargine dose decreased from baseline to week 4 in all treatment groups, primarily due to 20% reduction of insulin dose for patients with baseline HbA1c less than or equal to 8.0% (Figure 2F; eTable 5 in Supplement 2). At week 40, the mean percent change from baseline in insulin dose was 13.0% for 5-mg tirzepatide, 8.1% for 10-mg tirzepatide, −11.4% for 15-mg tirzepatide, and 75.0% for placebo (5 mg: difference, −35.4% [95% CI, −46.0% to −22.8%]; 10 mg: difference, −38.2% [95% CI, −48.3% to −26.1%]; 15 mg: difference, −49.3% [95% CI, −57.7% to −39.4%]; P < .001 for all; Table2; Figure2F; eFigure 4 in Supplement 2).\n\nAll doses of tirzepatide were associated with statistically significant improvements from baseline in total cholesterol, low-density lipoprotein cholesterol, very low-density lipoprotein cholesterol, and triglycerides at week 40 (eFigure 5 and eTable 6 in Supplement 2). Mean pulse rate change from baseline at week 40 was 1.3 to 5.6 beats per minute with tirzepatide groups and −0.8 beats per minute with the placebo group (eTable 7 and eFigure 6 in Supplement 2). Mean pulse rate values returned to baseline levels 4 weeks after treatment discontinuation for all doses of tirzepatide. At week 40, mean change in systolic and diastolic blood pressure was −6.1 to −12.6 mm Hg and −2.0 to −4.5 mm Hg for tirzepatide groups and −1.7 mm Hg and −2.1 mm Hg for the placebo group (eTable 7 in Supplement 2). Statistically significant improvements were observed in BMI and waist circumference with all doses of tirzepatide vs placebo at week 40 (eFigure 7 in Supplement 2).\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Additional Secondary and Exploratory Endpoints",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nAdverse Events and Tolerability\nOverall, 68.1% to 78.3% of tirzepatide-treated patients experienced at least 1 treatment-emergent adverse event compared with 67.5% of placebo-treated patients. The most frequent treatment-emergent adverse event in the tirzepatide groups were gastrointestinal, including diarrhea (12%-21% vs 10% in the placebo group), nausea (13%-18% vs 2.5% in the placebo group), vomiting (7%-13% vs 2.5% in the placebo group), and decreased appetite (7%-14% vs 1.7% in the placebo group) (Table 3). Most gastrointestinal events were mild to moderate in severity, and incidence of new events decreased over time in all tirzepatide groups (eTable 8 and eFigures 8 and 9 in Supplement 2). No deaths occurred during the study. Overall, 8% to 11% of tirzepatide-treated patients reported serious adverse events compared with 8% of placebo-treated patients.\n\nRates of premature treatment discontinuation due to adverse events were 6.0% (7/116) in the 5-mg tirzepatide group, 8.4% (10/119) in the 10-mg tirzepatide group, 10.8% (13/120) in the 15-mg tirzepatide group, and 2.5% (3/120) in the placebo group (Table 3).\n\nIncidence (rates) of hypoglycemia (blood glucose < 54 mg/dL or severe hypoglycemia) ranged from 14.2% to 19.3% (0.43 to 0.64 events/patient-year) in the tirzepatide groups compared with 12.5% (0.44 events/patient-year) in the placebo group (Table 3; eTable 9 in Supplement 2). Three episodes of severe hypoglycemia were reported in 3 patients: 2 in the 10-mg tirzepatide group and 1 in the 15-mg tirzepatide group (Table 3). Rescue therapy for severe persistent hyperglycemia was required for 1 patient each in the 5-mg and 15-mg tirzepatide groups compared with 5 patients in the placebo group. There were no reported cases of adjudication-confirmed pancreatitis and 3 adjudication-confirmed major adverse cardiovascular events (composite endpoint of death from cardiovascular or undetermined causes, myocardial infarction, stroke, and hospitalization for unstable angina) were reported (Table 3).\n\nThree patients in tirzepatide groups and two in the placebo group reported malignant neoplasms (eTable 10 in Supplement 2). No cases of diabetic retinopathy were reported in the tirzepatide groups. About 3% to 7% of patients treated with tirzepatide and 1% in the placebo group reported injection site reactions. No severe cases of hypersensitivity or injection site reactions were reported. Additional adverse event findings and supportive safety information are described in Table 3 and eTable 7 in Supplement 2.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Adverse Events and Tolerability",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nFigure 1 — Screening, Randomization, and Flow of Patients in the SURPASS-5 Trial\na Includes 1 participant each with absence of type 2 diabetes diagnosis, body mass index <23, serum calcitonin level 35 ng/L, not able to meet study requirements or of completing protocol due to drug/alcohol misuse or psychiatric disorder as judged by the investigator, and history of active/untreated malignancy or in remission.\n\nb See eTable 3 in Supplement 2 for the details of the adverse events that led to study drug discontinuation.\n\nc Study discontinuations include both before and after the primary end point visit.\n\n586 Adults with type 2 diabetes receiving stable doses of insulin glargine assessed for eligibility\n\n111 Excluded\n\n93 Did not meet screening criteria\n\n52 Did not meet baseline HbA1c criteria\n\n12 History of diabetic retinopathy or maculopathy\n\n10 Did not meet baseline eGFR criteria\n\n5 Were not receiving stable daily insulin glargine dose\n\n4 Did not require further insulin glargine dose increase at baseline\n\n2 Had acute hepatitis, other liver disease, or alanine transaminase value 3 times higher than normal range\n\n2 Unwilling to use diary or data recording\n\n6 Other reasonsa\n\n15 Withdrawals by patient\n\n1 Physician decision\n\n1 Adverse event\n\n1 Other reasons\n\n475 Randomized\n\n116 Received 5-mg tirzepatide\n\n11 Discontinued treatment\n\n7 Adverse eventsb\n\n4 Withdrew\n\n105 Completed 40-wk treatment\n\n7 Discontinued studyc\n\n3 Adverse events\n\n4 Withdrew\n\n109 Completed study\n\n116 Included in the primary analysis\n\n119 Received 10-mg tirzepatide\n\n14 Discontinued treatment\n\n10 Adverse eventsb\n\n3 Withdrew\n\n1 Protocol deviation\n\n105 Completed 40-wk treatment\n\n4 Discontinued studyc\n\n3 Withdrew\n\n1 Protocol deviation\n\n115 Completed study\n\n119 Included in the primary analysis\n\n120 Received 15-mg tirzepatide\n\n22 Discontinued treatment\n\n13 Adverse eventsb\n\n5 Withdrew\n\n2 Protocol deviation\n\n1 Lost to follow-up\n\n1 Other\n\n98 Completed 40-wk treatment\n\n10 Discontinued studyc\n\n5 Withdrew\n\n2 Adverse events\n\n2 Protocol deviation\n\n1 Lost to follow-up\n\n110 Completed study\n\n120 Included in the primary analysis\n\n120 Received placebo\n\n4 Discontinued treatment\n\n3 Adverse eventsb\n\n1 Protocol deviation\n\n116 Completed 40-wk treatment\n\n3 Discontinued studyc\n\n2 Withdrew\n\n1 Protocol deviation\n\n117 Completed study\n\n120 Included in the primary analysis\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Figure 1 — Screening, Randomization, and Flow of Patients in the SURPASS-5 Trial",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nDiscussion — Efficacy Context\nIn adults with type 2 diabetes and inadequate glycemic control despite treatment with insulin glargine with or without metformin, the addition of once-weekly tirzepatide, compared with placebo, resulted in statistically significant improvements in glycemic control and body weight reduction after 40 weeks.\n\nTo the authors’ knowledge, this is the first trial to assess the efficacy and adverse event profile of a dual glucose-dependent insulinotropic polypeptide/GLP-1 receptor agonist in combination with a basal insulin regimen. Although treatment guidelines generally recommend using GLP-1 receptor agonists prior to basal insulin in most cases, the treatment sequence may vary because the latter is still widely used as the first injectable therapy in clinical practice due to cost, reimbursement issues, and prescribing habits.16 The results from the current study provide clinically relevant information relative to the use of tirzepatide in combination with basal insulin that should be of help to clinicians when this treatment option is considered.\n\nThe significant glycemic improvements in the tirzepatide groups were associated with significantly lower insulin glargine use and significant body weight reduction compared with placebo. Despite the differences in glycemic control between the tirzepatide and placebo groups, the rate of clinically significant or severe hypoglycemia was below 1 event per patient-year in all treatment groups, which also needs to be considered in the context of mean endpoint HbA1c values of patients receiving tirzepatide. There was no proactive insulin dose reduction implemented in response to meeting or approaching a glycemic target, and therefore further research is warranted to explore whether this approach could result in substantial insulin sparing while providing adequate glycemic control and potentially reducing hypoglycemia risk. The effects of tirzepatide on glycemic control, body weight, lipid levels, and blood pressure on a background of titrated basal insulin in this trial were consistent with previously reported studies of tirzepatide11-14 and further validate its effectiveness across different patient populations differing in the duration of the disease, background glucose-lowering therapies, or comorbidities.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Discussion — Efficacy Context",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nDiscussion — Safety Profile and Study Strengths\nThe most commonly reported treatment-emergent adverse events for patients receiving tirzepatide were gastrointestinal in nature and decreased over time, especially after reaching maintenance doses. Overall, the adverse events observed in this study are generally consistent with the known safety profile of tirzepatide and GLP-1 receptor agonists. 2-6\n\nStrengths of the study include the randomized, double-blind, placebo-controlled design and titration of background basal insulin using a treat-to-target algorithm.\n\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Discussion — Safety Profile and Study Strengths",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+,
+{
+  "text": "\nLimitations\nThis study has several limitations. First, the patients enrolled in this study were treated with insulin glargine with or without metformin, and therefore the observations may not be directly extrapolated to other regimens using different oral antihyperglycemic medications. Second, the lack of adjustment of insulin dose for the first 4 weeks of treatment may have initially favored patients receiving tirzepatide, although this was compensated during the remainder of the 40-week treatment period. Third, the postprandial glucose excursions observed in the placebo group suggest an additional prandial intervention was likely needed in some patients, despite the strict inclusion criteria and the treat-to-target-approach used in the study. Fourth, although gastrointestinal adverse events and their severity are typically self-reported in most clinical trials, this approach has limitations. Fifth, blinding may have been partially affected by the observed gastrointestinal adverse events, body weight loss, and glycemic improvement with little or no increment in insulin dose. Sixth, due to the global nature of the study and the countries participating in it, the percentage of participants identifying as certain racial or ethnic groups was low.\n\n\nConclusions\nAmong patients with type 2 diabetes and inadequate glycemic control despite treatment with insulin glargine, the addition of subcutaneous tirzepatide, compared with placebo, to titrated insulin glargine resulted in statistically significant improvements in glycemic control after 40 weeks.\n",
+  "source": "Surpass-5",
+  "metadata": {
+    "keywords": "Limitations,Conclusions",
+    "entities": "",
+    "entities_list": [],
+    "filename": "Surpass-5"
+  }
+}
+]
